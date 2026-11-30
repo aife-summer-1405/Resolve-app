@@ -85,7 +85,7 @@ const ContactUsPage = () => {
                     id="firstName"
                     name="firstName"
                     type="text"
-                    placeholder="محمد رضا ساداتی"
+                   
                     className="h-[48px] w-full rounded-xl border border-[#777777] bg-transparent px-4 text-right text-[12px] text-white outline-none transition focus:border-[#8CFF45]"
                   />
                 </div>
